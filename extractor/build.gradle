@@ -27,7 +27,7 @@ checkstyleTest {
 }
 
 ext {
-    rhinoVersion = '1.8.1'
+    rhinoVersion = '1.9.0'
     protobufVersion = '4.33.2'
 }
 
